@@ -1,0 +1,13 @@
+*.key
+*.pem
+token.txt
+.env
+*.db
+*.db-wal
+*.db-shm
+queue/
+logs/
+raw_cron.txt
+clean_cron
+temp_cron
+final_cron.txt
